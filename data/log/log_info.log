@@ -1,0 +1,184 @@
+26-03-19.16:38:01.655 [main            ] INFO  Application            - Starting Application using Java 17.0.15 with PID 52020 (D:\Develop\personalProjects\mcp-gateway-tool\mcp-gateway-tool-app\target\classes started by 30508 in D:\Develop\personalProjects\mcp-gateway-tool)
+26-03-19.16:38:01.657 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-03-19.16:38:02.275 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[site.kuril]' package. Please check your configuration.
+26-03-19.16:38:02.747 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8777 (http)
+26-03-19.16:38:02.760 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8777"]
+26-03-19.16:38:02.761 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-03-19.16:38:02.762 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.36]
+26-03-19.16:38:02.833 [main            ] INFO  [/api-gateway]         - Initializing Spring embedded WebApplicationContext
+26-03-19.16:38:02.834 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1138 ms
+26-03-19.16:38:02.887 [main            ] WARN  AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mcpGatewayController': Lookup method resolution failed
+26-03-19.16:38:02.890 [main            ] INFO  StandardService        - Stopping service [Tomcat]
+26-03-19.16:38:02.908 [main            ] INFO  ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+26-03-19.16:38:02.926 [main            ] ERROR SpringApplication      - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mcpGatewayController': Lookup method resolution failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:368)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineConstructorsFromBeanPostProcessors(AbstractAutowireCapableBeanFactory.java:1320)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1215)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at site.kuril.Application.main(Application.java:12)
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [site.kuril.trigger.http.McpGatewayController] from ClassLoader [jdk.internal.loader.ClassLoaders$AppClassLoader@5e481248]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483)
+	at org.springframework.util.ReflectionUtils.doWithLocalMethods(ReflectionUtils.java:320)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:476)
+	... 21 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: reactor/core/publisher/Flux
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3402)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2504)
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465)
+	... 23 common frames omitted
+Caused by: java.lang.ClassNotFoundException: reactor.core.publisher.Flux
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 27 common frames omitted
+26-03-19.16:39:31.331 [main            ] INFO  Application            - Starting Application using Java 17.0.15 with PID 25976 (D:\Develop\personalProjects\mcp-gateway-tool\mcp-gateway-tool-app\target\classes started by 30508 in D:\Develop\personalProjects\mcp-gateway-tool)
+26-03-19.16:39:31.334 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-03-19.16:39:32.112 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[site.kuril]' package. Please check your configuration.
+26-03-19.16:39:32.608 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8777 (http)
+26-03-19.16:39:32.620 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8777"]
+26-03-19.16:39:32.622 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-03-19.16:39:32.622 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.36]
+26-03-19.16:39:32.691 [main            ] INFO  [/api-gateway]         - Initializing Spring embedded WebApplicationContext
+26-03-19.16:39:32.692 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1320 ms
+26-03-19.16:39:32.748 [main            ] INFO  McpGatewayController   - McpGatewayController 初始化
+26-03-19.16:39:32.756 [main            ] INFO  SessionManagementService - 会话管理服务已启动，会话超时时间: 30 分钟
+26-03-19.16:39:32.915 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-03-19.16:39:33.368 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8777"]
+26-03-19.16:39:33.391 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8777 (http) with context path '/api-gateway'
+26-03-19.16:39:33.402 [main            ] INFO  Application            - Started Application in 2.665 seconds (process running for 3.422)
+26-03-19.16:39:44.327 [http-nio-8777-exec-1] INFO  [/api-gateway]         - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-03-19.16:39:44.327 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-03-19.16:39:44.328 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+26-03-19.16:39:44.419 [http-nio-8777-exec-1] INFO  McpGatewayController   - 建立 MCP SSE 连接，gatewayId:test10001
+26-03-19.16:39:44.426 [http-nio-8777-exec-1] INFO  RootNode               - 进入根节点-RootNode:test10001
+26-03-19.16:39:44.427 [http-nio-8777-exec-1] INFO  VerifyNode             - 验证节点-VerifyNode:test10001
+26-03-19.16:39:44.427 [http-nio-8777-exec-1] INFO  SessionNode            - 创建会话-SessionNode:test10001
+26-03-19.16:39:44.427 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001
+26-03-19.16:39:44.473 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001 sessionId:dccbeb7a-c2cc-426c-9813-04e3d4197c66,当前活跃会话数:1
+26-03-19.16:39:44.474 [http-nio-8777-exec-1] INFO  EndNode                - 结束节点-EndNode:test10001
+26-03-19.16:39:44.499 [http-nio-8777-exec-1] WARN  RequestMappingHandlerAdapter - !!!
+Performing asynchronous handling through the default Spring MVC SimpleAsyncTaskExecutor.
+This executor is not suitable for production use under load.
+Please, configure an AsyncTaskExecutor through the WebMvc config.
+-------------------------------
+!!!
+26-03-19.16:43:02.103 [SpringApplicationShutdownHook] INFO  GracefulShutdown       - Commencing graceful shutdown. Waiting for active requests to complete
+26-03-19.16:43:02.368 [tomcat-shutdown ] INFO  GracefulShutdown       - Graceful shutdown complete
+26-03-19.16:43:07.558 [main            ] INFO  Application            - Starting Application using Java 17.0.15 with PID 32328 (D:\Develop\personalProjects\mcp-gateway-tool\mcp-gateway-tool-app\target\classes started by 30508 in D:\Develop\personalProjects\mcp-gateway-tool)
+26-03-19.16:43:07.559 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-03-19.16:43:08.334 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[site.kuril]' package. Please check your configuration.
+26-03-19.16:43:08.929 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8777 (http)
+26-03-19.16:43:08.946 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8777"]
+26-03-19.16:43:08.948 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-03-19.16:43:08.948 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.36]
+26-03-19.16:43:09.026 [main            ] INFO  [/api-gateway]         - Initializing Spring embedded WebApplicationContext
+26-03-19.16:43:09.027 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1426 ms
+26-03-19.16:43:09.095 [main            ] INFO  McpGatewayController   - McpGatewayController 初始化
+26-03-19.16:43:09.103 [main            ] INFO  SessionManagementService - 会话管理服务已启动，会话超时时间: 30 分钟
+26-03-19.16:43:09.269 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-03-19.16:43:09.756 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8777"]
+26-03-19.16:43:09.793 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8777 (http) with context path '/api-gateway'
+26-03-19.16:43:09.802 [main            ] INFO  Application            - Started Application in 2.76 seconds (process running for 3.363)
+26-03-19.16:43:12.152 [http-nio-8777-exec-1] INFO  [/api-gateway]         - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-03-19.16:43:12.153 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-03-19.16:43:12.154 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+26-03-19.16:43:12.194 [http-nio-8777-exec-1] INFO  McpGatewayController   - 建立 MCP SSE 连接，gatewayId:test10001
+26-03-19.16:43:12.197 [http-nio-8777-exec-1] INFO  RootNode               - 进入根节点-RootNode:test10001
+26-03-19.16:43:12.197 [http-nio-8777-exec-1] INFO  VerifyNode             - 验证节点-VerifyNode:test10001
+26-03-19.16:43:12.197 [http-nio-8777-exec-1] INFO  SessionNode            - 创建会话-SessionNode:test10001
+26-03-19.16:43:12.197 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001
+26-03-19.16:43:12.215 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001 sessionId:304f60fc-e642-4ff8-a55b-f2949ce5dc26,当前活跃会话数:1
+26-03-19.16:43:12.215 [http-nio-8777-exec-1] INFO  EndNode                - 结束节点-EndNode:test10001
+26-03-19.16:43:12.385 [http-nio-8777-exec-1] WARN  RequestMappingHandlerAdapter - !!!
+Performing asynchronous handling through the default Spring MVC SimpleAsyncTaskExecutor.
+This executor is not suitable for production use under load.
+Please, configure an AsyncTaskExecutor through the WebMvc config.
+-------------------------------
+!!!
+26-03-19.16:44:21.165 [SpringApplicationShutdownHook] INFO  GracefulShutdown       - Commencing graceful shutdown. Waiting for active requests to complete
+26-03-19.16:44:21.429 [tomcat-shutdown ] INFO  GracefulShutdown       - Graceful shutdown complete
+26-03-19.16:44:50.067 [main            ] INFO  Application            - Starting Application using Java 17.0.15 with PID 50432 (D:\Develop\personalProjects\mcp-gateway-tool\mcp-gateway-tool-app\target\classes started by 30508 in D:\Develop\personalProjects\mcp-gateway-tool)
+26-03-19.16:44:50.068 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-03-19.16:44:50.784 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[site.kuril]' package. Please check your configuration.
+26-03-19.16:44:51.307 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8777 (http)
+26-03-19.16:44:51.332 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8777"]
+26-03-19.16:44:51.334 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-03-19.16:44:51.334 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.36]
+26-03-19.16:44:51.421 [main            ] INFO  [/api-gateway]         - Initializing Spring embedded WebApplicationContext
+26-03-19.16:44:51.421 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1315 ms
+26-03-19.16:44:51.483 [main            ] INFO  McpGatewayController   - McpGatewayController 初始化
+26-03-19.16:44:51.489 [main            ] INFO  SessionManagementService - 会话管理服务已启动，会话超时时间: 30 分钟
+26-03-19.16:44:51.654 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-03-19.16:44:52.107 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8777"]
+26-03-19.16:44:52.124 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8777 (http) with context path '/api-gateway'
+26-03-19.16:44:52.133 [main            ] INFO  Application            - Started Application in 2.606 seconds (process running for 3.218)
+26-03-19.16:44:56.709 [http-nio-8777-exec-1] INFO  [/api-gateway]         - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-03-19.16:44:56.709 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-03-19.16:44:56.710 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+26-03-19.16:44:56.753 [http-nio-8777-exec-1] INFO  McpGatewayController   - 建立 MCP SSE 连接，gatewayId:test10001
+26-03-19.16:44:56.757 [http-nio-8777-exec-1] INFO  RootNode               - 进入根节点-RootNode:test10001
+26-03-19.16:44:56.757 [http-nio-8777-exec-1] INFO  VerifyNode             - 验证节点-VerifyNode:test10001
+26-03-19.16:44:56.757 [http-nio-8777-exec-1] INFO  SessionNode            - 创建会话-SessionNode:test10001
+26-03-19.16:44:56.757 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001
+26-03-19.16:44:56.769 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001 sessionId:c18af131-54c6-4616-835a-4daaa6248cce,当前活跃会话数:1
+26-03-19.16:44:56.769 [http-nio-8777-exec-1] INFO  EndNode                - 结束节点-EndNode:test10001
+26-03-19.16:44:56.894 [http-nio-8777-exec-1] WARN  RequestMappingHandlerAdapter - !!!
+Performing asynchronous handling through the default Spring MVC SimpleAsyncTaskExecutor.
+This executor is not suitable for production use under load.
+Please, configure an AsyncTaskExecutor through the WebMvc config.
+-------------------------------
+!!!
+26-03-19.16:45:37.770 [SpringApplicationShutdownHook] INFO  GracefulShutdown       - Commencing graceful shutdown. Waiting for active requests to complete
+26-03-19.16:45:38.041 [tomcat-shutdown ] INFO  GracefulShutdown       - Graceful shutdown complete
+26-03-19.16:45:42.892 [main            ] INFO  Application            - Starting Application using Java 17.0.15 with PID 18748 (D:\Develop\personalProjects\mcp-gateway-tool\mcp-gateway-tool-app\target\classes started by 30508 in D:\Develop\personalProjects\mcp-gateway-tool)
+26-03-19.16:45:42.894 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-03-19.16:45:43.615 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[site.kuril]' package. Please check your configuration.
+26-03-19.16:45:44.170 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8777 (http)
+26-03-19.16:45:44.182 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8777"]
+26-03-19.16:45:44.185 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-03-19.16:45:44.185 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.36]
+26-03-19.16:45:44.254 [main            ] INFO  [/api-gateway]         - Initializing Spring embedded WebApplicationContext
+26-03-19.16:45:44.255 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1314 ms
+26-03-19.16:45:44.326 [main            ] INFO  McpGatewayController   - McpGatewayController 初始化
+26-03-19.16:45:44.338 [main            ] INFO  SessionManagementService - 会话管理服务已启动，会话超时时间: 30 分钟
+26-03-19.16:45:44.532 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-03-19.16:45:44.959 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8777"]
+26-03-19.16:45:44.980 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8777 (http) with context path '/api-gateway'
+26-03-19.16:45:44.988 [main            ] INFO  Application            - Started Application in 2.598 seconds (process running for 3.174)
+26-03-19.16:45:48.025 [http-nio-8777-exec-1] INFO  [/api-gateway]         - Initializing Spring DispatcherServlet 'dispatcherServlet'
+26-03-19.16:45:48.025 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+26-03-19.16:45:48.028 [http-nio-8777-exec-1] INFO  DispatcherServlet      - Completed initialization in 2 ms
+26-03-19.16:45:48.079 [http-nio-8777-exec-1] INFO  McpGatewayController   - 建立 MCP SSE 连接，gatewayId:test10001
+26-03-19.16:45:48.083 [http-nio-8777-exec-1] INFO  RootNode               - 进入根节点-RootNode:test10001
+26-03-19.16:45:48.083 [http-nio-8777-exec-1] INFO  VerifyNode             - 验证节点-VerifyNode:test10001
+26-03-19.16:45:48.083 [http-nio-8777-exec-1] INFO  SessionNode            - 创建会话-SessionNode:test10001
+26-03-19.16:45:48.083 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001
+26-03-19.16:45:48.096 [http-nio-8777-exec-1] INFO  SessionManagementService - 创建会话 gatewayId:test10001 sessionId:43c77db5-4bb7-43d8-8837-d662d531a83b,当前活跃会话数:1
+26-03-19.16:45:48.097 [http-nio-8777-exec-1] INFO  EndNode                - 结束节点-EndNode:test10001
+26-03-19.16:45:48.272 [http-nio-8777-exec-1] WARN  RequestMappingHandlerAdapter - !!!
+Performing asynchronous handling through the default Spring MVC SimpleAsyncTaskExecutor.
+This executor is not suitable for production use under load.
+Please, configure an AsyncTaskExecutor through the WebMvc config.
+-------------------------------
+!!!
