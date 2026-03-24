@@ -34,4 +34,11 @@ public interface ISessionManagementService {
      * 关闭会话管理服务
      */
     void shutdown();
+
+    /**
+     * 会话消息服务接口
+     */
+    interface ISessionMessageService {
+
+    }
 }
